@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/
+checkpoints/
+*.egg-info/
+.DS_Store
+results/*.pt
+results/run.log
+results/run1.log

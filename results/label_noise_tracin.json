@@ -1,0 +1,38 @@
+{
+ "config": {
+  "n": 8000,
+  "noise": 0.1
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "acc_trained_on_noisy": 0.9497228860855103,
+   "precision_tracin_self_influence": 0.9737499952316284,
+   "precision_final_loss": 0.9950000047683716,
+   "precision_random": 0.11124999821186066,
+   "acc_after_removing_tracin_top": 0.9655581712722778,
+   "acc_after_removing_random": 0.9536817073822021,
+   "acc_oracle_clean_labels": 0.9697545766830444
+  },
+  {
+   "seed": 1,
+   "acc_trained_on_noisy": 0.9605700969696045,
+   "precision_tracin_self_influence": 0.9262499809265137,
+   "precision_final_loss": 0.9887499809265137,
+   "precision_random": 0.10374999791383743,
+   "acc_after_removing_tracin_top": 0.955898642539978,
+   "acc_after_removing_random": 0.9636579751968384,
+   "acc_oracle_clean_labels": 0.9664291143417358
+  },
+  {
+   "seed": 2,
+   "acc_trained_on_noisy": 0.9547901749610901,
+   "precision_tracin_self_influence": 0.96875,
+   "precision_final_loss": 0.9937499761581421,
+   "precision_random": 0.0949999988079071,
+   "acc_after_removing_tracin_top": 0.9615993499755859,
+   "acc_after_removing_random": 0.9491686224937439,
+   "acc_oracle_clean_labels": 0.9652414917945862
+  }
+ ]
+}
